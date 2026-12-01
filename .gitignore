@@ -1,0 +1,7 @@
+/.local/
+/node_modules/
+/runtime.json
+.env
+.env.*
+*.pem
+*.key

@@ -1,0 +1,25 @@
+{
+  "name": "codex-antigravity-workbench",
+  "version": "1.0.0",
+  "description": "Shared Windows AI workbench and scoped bidirectional MCP code review template for OpenAI Codex and Google Antigravity",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Galio1991/codex-antigravity-workbench.git"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "index": "node scripts/project-index.mjs",
+    "index:check": "node scripts/project-index.mjs --check",
+    "doctor": "node scripts/doctor.mjs",
+    "prepare-review": "node scripts/prepare-review.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.0.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.0.0"
+  }
+}

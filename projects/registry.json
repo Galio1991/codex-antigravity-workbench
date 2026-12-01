@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "projects": [
+    { "id": "workbench", "name": "AI Workbench", "path": ".", "log": "logs/workbench.md", "notes": "Shared rules, memory index, project registry, and scoped bidirectional review tooling" },
+    { "id": "demo", "name": "Review Demo", "path": "./examples/review-demo", "log": "logs/demo.md", "notes": "Built-in example project for offline testing and review packet walkthroughs" }
+  ]
+}

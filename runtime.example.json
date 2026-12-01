@@ -1,0 +1,7 @@
+{
+  "node": "node",
+  "codex": "codex",
+  "agy": "./.local/bin/agy/agy.exe",
+  "source": "./vendor/antigravity-bridge",
+  "sourceCommit": "8dc29375812ad5b32c66f553334a3a0ff7e4d404"
+}
